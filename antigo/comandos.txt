@@ -71,6 +71,8 @@ if not exist "MPC-HC.2.8.7.x64.exe" curl.exe -sSL "https://github.com/clsid2/mpc
 MPC-HC.2.8.7.x64.exe /VERYSILENT /NORESTART
 %ProgramFiles%\MPC-HC\mpc-hc64.exe /regvid
 %ProgramFiles%\MPC-HC\mpc-hc64.exe /regaud
+powershell -NoProfile -EncodedCommand cgBlAGcAIABhAGQAZAAgACIASABLAEMAVQBcAFMAbwBmAHQAdwBhAHIAZQBcAE0AUABDAC0ASABDAFwATQBQAEMALQBIAEMAXABTAGUAdAB0AGkAbgBnAHMAIgAgAC8AdgAgAFMAdQBiAHQAaQB0AGwAZQBzAFAAcgBvAHYAaQBkAGUAcgBzACAALwB0ACAAUgBFAEcAXwBTAFoAIAAvAGQAIAAiADwAfABPAHAAZQBuAFMAdQBiAHQAaQB0AGwAZQBzADIAfABvAHAAZQBuAHMAdQBiAG0AcABjADIAMAAyADUAfABZADUAUgB3AFQAYwA3AEgASAA5AEEASAB4AFUAMAB4AHMAWgA3AGkAawBRAD0APQB8ADEAfAAwAHwAPgAiACAALwBmAA==
+reg add "HKCU\Software\MPC-HC\MPC-HC\Settings" /v SubtitlesLanguageOrder /t REG_SZ /d "pt,pb" /f
 curl.exe -sSL "https://mega.nz/MEGAsyncSetup64.exe" -o "MEGAsyncSetup64.exe"
 MEGAsyncSetup64.exe /S
 curl.exe -sSL "https://download.mozilla.org/?product=firefox-latest&os=win64&lang=pt-PT" -o "FirefoxSetup.exe" --retry 5 --retry-all-errors --retry-connrefused --retry-delay 5
